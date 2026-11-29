@@ -1,4 +1,4 @@
-{% set version = "0.4.0" %}
+{% set version = "0.4.1" %}
 
 package:
   name: particula
@@ -6,7 +6,7 @@ package:
 
 source:
   url: https://github.com/uncscode/particula/archive/refs/tags/v{{ version }}.tar.gz
-  sha256: 0702f411ec20c7c2bcb05b0fc12e70676471ddba70788c49aa8ba277b1d76200
+  sha256: de62f667ff48325bcb15a9a0c3c6d1c309fe007c55b6a1e176ea52a8160d7c93
 
 build:
   number: 0
